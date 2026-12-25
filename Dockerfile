@@ -7,6 +7,7 @@ FROM python:3.11-slim
 WORKDIR /app
 RUN useradd --create-home --shell /usr/sbin/nologin appuser
 COPY --from=builder /install /usr/local
+RUN pip uninstall -y setuptools wheel pip
 COPY app.py .
 USER appuser
 EXPOSE 5000
