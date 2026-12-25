@@ -1,0 +1,8 @@
+# Remplacer les comptes ci-dessous par les identifiants GitHub de l'équipe,
+# puis retirer le commentaire au début de chaque règle.
+# /app.py               @compte-de-B
+# /tests/               @compte-de-B
+# /Dockerfile           @compte-de-C
+# /docker-compose.yml   @compte-de-C
+# /.github/workflows/   @compte-de-D
+# /infra/               @compte-de-A
