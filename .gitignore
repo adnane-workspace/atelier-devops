@@ -12,3 +12,7 @@ dist/
 *.egg-info/
 .env
 .env.local
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
